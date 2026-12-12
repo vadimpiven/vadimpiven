@@ -18,7 +18,7 @@ provides commercial support for the database engine MongoDB\
 - Developed persistent statistics collection for a cost-based query
   planner, enabling it to select optimal execution plans in less time.
 
-Key technologies: C++.
+Key technologies: C++, Bazel.
 
 **Rust / Node.js Software Developer**\
 [MiLaboratories](https://milaboratories.com/), a biotech startup
