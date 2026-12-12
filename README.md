@@ -13,6 +13,11 @@ seamless user experience.
 provides commercial support for the database engine MongoDB\
 **August 2026 - Present**
 
+- Exposed active per-query configuration in live query monitoring and
+  profiling, simplifying production query troubleshooting.
+- Developed persistent statistics collection for a cost-based query
+  planner, enabling it to select optimal execution plans in less time.
+
 Key technologies: C++.
 
 **Rust / Node.js Software Developer**\
