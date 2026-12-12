@@ -22,7 +22,7 @@
     ],
   ),
   technologies: [
-    C++.
+    C++, Bazel.
   ],
 )
 
