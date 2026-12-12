@@ -9,7 +9,18 @@
     for the database engine MongoDB
   ],
   dates: "August 2026 - Present",
-  achievements: (),
+  achievements: (
+    [
+      Exposed active per-query configuration in live
+      query monitoring and profiling, simplifying
+      production query troubleshooting.
+    ],
+    [
+      Developed persistent statistics collection for a
+      cost-based query planner, enabling it to select
+      optimal execution plans in less time.
+    ],
+  ),
   technologies: [
     C++.
   ],
